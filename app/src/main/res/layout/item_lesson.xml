@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/lectureContainer"
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingVertical="6dp"
+        android:paddingHorizontal="16dp"
+        android:gravity="center_vertical"
+        tools:ignore="MissingConstraints">
+
+        <!-- Время -->
+        <TextView
+            android:id="@+id/time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="80dp"
+            android:text="10:40–11:10"
+            style="@style/LessonStyleBig" />
+
+        <!-- Вертикальная разделительная линия -->
+        <View
+            android:layout_width="2dp"
+            android:layout_height="24dp"
+            android:layout_marginHorizontal="12dp"
+            android:background="#000066" />
+
+        <!-- Название предмета (растягивается) -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="АПМБ"
+            style="@style/LessonStyleSmall" />
+
+        <!-- Аудитория -->
+        <TextView
+            android:id="@+id/room"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="А-21"
+            style="@style/LessonStyleBig" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

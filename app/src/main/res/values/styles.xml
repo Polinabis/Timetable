@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LessonStyleBig" parent="Widget.Material3.CheckedTextView">
+        <item name="android:textColor">#000066</item>
+        <item name="android:textSize">14dp</item>
+        <item name="fontFamily">Calibri Light</item>
+    </style>
+    <style name="LessonStyleSmall" parent="Widget.Material3.CheckedTextView">
+        <item name="android:textColor">#000066</item>
+        <item name="android:textSize">13dp</item>
+        <item name="fontFamily">Calibri Light</item>
+    </style>
+    <style name="DayOfWeekStyle" parent="Widget.Material3.CheckedTextView">
+        <item name="android:textColor">#000066</item>
+        <item name="android:textSize">25dp</item>
+        <item name="fontFamily">Calibri Light</item>
+    </style>
+    <style name="DayOfWeekBoldStyle" parent="Widget.Material3.CheckedTextView">
+        <item name="android:textColor">#000066</item>
+        <item name="android:textSize">25dp</item>
+        <item name="fontFamily">Calibri Light</item>
+    </style>
+
+</resources>
